@@ -1,0 +1,25 @@
+{
+    "id": 63864684,
+    "name": "Azure Horizon",
+    "author": "Renedi",
+    "creators": [],
+    "verifier": "Renedi",
+    "verification": "https://youtu.be/7zJWs1O_J5Y",
+    "percentToQualify": "60",
+    "enjoyment":6,
+    "difficulty":0,
+    "description": "93 bro",
+    "tags": [
+        "2.2",
+        "long",
+        "flow"
+    ],
+    "records": [
+       {
+            "user": "Patat",
+            "link": "https://youtu.be/7zJWs1O_J5Y",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}
