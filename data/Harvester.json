@@ -1,0 +1,29 @@
+{
+    "id": 153345346,
+    "name": "Harvester",
+    "author": "kreno",
+    "creators": [],
+    "verifier": "kreno",
+    "verification": "https://youtu.be/wnxf1zuflfo",
+    "percentToQualify": "65",
+    "enjoyment":10,
+    "difficulty":0,
+    "description": "Fluke from 57, amazing level",
+    "tags": [
+        "2.2",
+        "long",
+        "ship",
+        "wave",
+        "cube",
+        "learny",
+        "chokepoints"
+    ],
+    "records": [
+                {
+            "user": "Patat",
+            "link": "https://youtu.be/wnxf1zuflfo",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}
